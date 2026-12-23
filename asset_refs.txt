@@ -1,0 +1,12 @@
+Assets\Prefabs\Cone.prefab:17:  m_TagString: Obstacle
+Assets\Prefabs\Crate.prefab:200:  m_TagString: Obstacle
+Assets\Prefabs\Rock.prefab:17:  m_TagString: Obstacle
+Assets\Scenes\SampleScene.unity:612:  m_Name: GameOverPanel
+Assets\Scenes\SampleScene.unity:1229:  m_EditorClassIdentifier: Assembly-CSharp::UIManager
+Assets\Scenes\SampleScene.unity:1260:  m_Name: ObstacleManager
+Assets\Scenes\SampleScene.unity:1277:  m_EditorClassIdentifier: Assembly-CSharp::CreateObstacle
+Assets\Scenes\SampleScene.unity:1281:  spawnPoint: {fileID: 1282305033}
+Assets\Scenes\SampleScene.unity:1405:  m_EditorClassIdentifier: Assembly-CSharp::PlayerController
+Assets\Scenes\SampleScene.unity:1407:  groundCheck: {fileID: 1316518571}
+Assets\Scenes\SampleScene.unity:1408:  groundCheckRadius: 0.12
+Assets\Scenes\SampleScene.unity:1415:  obstacleTag: Obstacle
